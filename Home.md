@@ -1,6 +1,6 @@
 MAPP demonstrations (training data), benchmark instances, and trained models are available below.
 
-#### [ctrm\_data.zip](./ctrm_data.zip)
+#### [ctrm\_data.zip](./ctrm_data.zip) (45.2MB)
 
 ---
 
