@@ -1,5 +1,3 @@
-# Additional Materials
-
 MAPP demonstrations (training data), benchmark instances, and trained models are available below.
 
 #### [ctrm\_data.zip](./ctrm_data.zip)
